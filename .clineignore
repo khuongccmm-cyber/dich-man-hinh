@@ -1,0 +1,26 @@
+# ===== File thực thi / build output =====
+*.exe
+*.apk
+
+# ===== Thư mục dữ liệu / build =====
+du_lieu/
+build/
+dist/
+
+# ===== Python cache =====
+__pycache__/
+*.pyc
+
+# ===== Android / Gradle =====
+.gradle/
+local.properties
+*.iml
+
+# (Tùy chọn) Bỏ comment các dòng dưới nếu muốn Cline bỏ qua thêm:
+# *.log
+# *.tmp
+# .venv/
+# venv/
+# node_modules/
+# .idea/
+# .vscode/
